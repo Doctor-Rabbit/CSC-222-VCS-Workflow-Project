@@ -1,10 +1,12 @@
 #include <iostream>
 using namespace std;
 int main() {
-	char first, middle, last;
-	first = 'M';
-	middle = 'D';
-	last = 'M';
-	cout << first << middle << last << endl;
+	string name, address, phoneNumber;
+	name = "Matthew Mangosing";
+	address = "123 Main Street";
+	phoneNumber = "757-123-4567";
+	cout << name << endl;
+	cout << address << endl;
+	cout << phoneNumber << endl;
 	return 0;
 }
